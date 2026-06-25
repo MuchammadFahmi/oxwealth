@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>0xWealth — Your Wealth. One Intelligent Place.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="noise"></div>
+
+<!-- ═══════════════════════════ NAV ═══════════════════════════ -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <!-- Logo: green circle with W arrow icon + text -->
+    <a href="#" class="nav-logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="14" cy="14" r="14" fill="#10b981"/>
+          <path d="M8 18 L12 10 L14 15 L16 10 L20 18" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <path d="M14 9 L17 12" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <span class="logo-text">0xwealth</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#how">How it Works</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#intelligence">Intelligence</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#cta">Early Access</a></li>
+    </ul>
+    <a href="#cta" class="nav-cta">Request Early Access</a>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+<section id="hero" class="hero-section">
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-title-wrap">
+        <div class="line-mask"><h1 class="hero-line1">Your Wealth.</h1></div>
+        <div class="line-mask"><h1 class="hero-line2">One Intelligent Place.</h1></div>
+      </div>
+      <p class="hero-desc">Manage crypto, stocks, predictions, and spending in a single, beautifully simple app — built for the future of money.</p>
+      <div class="hero-btns">
+        <a href="#cta" class="btn-primary">Request Early Access &nbsp;→</a>
+        <a href="#how" class="btn-ghost">View Platform &nbsp;↗</a>
+      </div>
+      <p class="hero-sub">Built for people who want clarity, control, and confidence.</p>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-3d-wrap" id="hero3d">
+        <!-- Outer ring -->
+        <div class="ring ring-outer"></div>
+        <div class="ring ring-inner"></div>
+        <!-- Phone mockup -->
+        <div class="phone-mockup">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="ph-topbar">
+              <span class="ph-time">13:12</span>
+              <div class="ph-icons">
+                <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><rect x="0" y="2" width="2" height="6" rx="1" fill="white" opacity=".5"/><rect x="3" y="1" width="2" height="7" rx="1" fill="white" opacity=".7"/><rect x="6" y="0" width="2" height="8" rx="1" fill="white"/><rect x="10" y="1" width="2" height="7" rx="1" fill="white"/></svg>
+                <svg width="10" height="8" viewBox="0 0 10 8" fill="none"><path d="M5 1C7.8 1 9.5 2.5 9.5 2.5L8 4C8 4 7 3 5 3C3 3 2 4 2 4L0.5 2.5C0.5 2.5 2.2 1 5 1Z" fill="white"/><path d="M5 4C6.3 4 7.2 4.8 7.2 4.8L5.9 6.1C5.9 6.1 5.5 5.7 5 5.7C4.5 5.7 4.1 6.1 4.1 6.1L2.8 4.8C2.8 4.8 3.7 4 5 4Z" fill="white"/><circle cx="5" cy="7" r="0.8" fill="white"/></svg>
+              </div>
+            </div>
+            <div class="ph-title">Portfolio</div>
+            <div class="ph-tabs">
+              <span class="ph-tab active">Total</span>
+              <span class="ph-tab">1W</span>
+              <span class="ph-tab">1M</span>
+              <span class="ph-tab">1Y</span>
+            </div>
+            <div class="ph-chart-area">
+              <svg viewBox="0 0 180 75" preserveAspectRatio="none" style="width:100%;height:75px">
+                <defs>
+                  <linearGradient id="cg" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#10b981" stop-opacity="0.35"/>
+                    <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <path d="M0,65 C10,62 20,55 35,48 C50,41 55,50 70,38 C85,26 95,32 110,22 C125,12 135,18 150,8 C160,3 170,5 180,2" fill="none" stroke="#10b981" stroke-width="1.8"/>
+                <path d="M0,65 C10,62 20,55 35,48 C50,41 55,50 70,38 C85,26 95,32 110,22 C125,12 135,18 150,8 C160,3 170,5 180,2 L180,75 L0,75Z" fill="url(#cg)"/>
+              </svg>
+            </div>
+            <div class="ph-perf-label">Performance (Week)</div>
+            <div class="ph-balance">+$3,420</div>
+            <div class="ph-alloc-label">Asset Allocation</div>
+            <div class="ph-alloc-row">
+              <span class="ph-alloc-dot crypto"></span><span>54%</span>
+              <span class="ph-alloc-dot stocks"></span><span>47%</span>
+              <span class="ph-alloc-dot cash"></span><span>39%</span>
+            </div>
+            <div class="ph-bottom-bar">
+              <div class="ph-bb-item active">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="4"/><line x1="7" y1="12" x2="17" y2="12"/><line x1="12" y1="7" x2="12" y2="17"/></svg>
+              </div>
+              <div class="ph-bb-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ CARDS ═══════════════════════════ -->
+<section id="cards" class="cards-section">
+  <div class="section-glow"></div>
+  <h2 class="section-title">Managing Money Shouldn't<br>Feel Fragmented</h2>
+  <p class="section-sub">Today, your wealth is spread across multiple apps — wallets, stingo, loans, and <span class="text-muted">spending accounts.</span></p>
+
+  <div class="cards-stage">
+    <!-- LEFT card: dark green -->
+    <div class="visa-card card-left" id="cardLeft">
+      <div class="card-top-row">
+        <div class="card-chip">
+          <svg viewBox="0 0 32 24" fill="none">
+            <rect width="32" height="24" rx="4" fill="url(#chip)"/>
+            <defs>
+              <linearGradient id="chip" x1="0" y1="0" x2="32" y2="24" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#e0b84a"/>
+                <stop offset="50%" stop-color="#c8941c"/>
+                <stop offset="100%" stop-color="#a87010"/>
+              </linearGradient>
+            </defs>
+            <rect x="4" y="8" width="24" height="8" rx="2" fill="rgba(0,0,0,0.15)"/>
+            <line x1="16" y1="0" x2="16" y2="24" stroke="rgba(0,0,0,0.12)" stroke-width="1"/>
+            <line x1="0" y1="12" x2="32" y2="12" stroke="rgba(0,0,0,0.12)" stroke-width="1"/>
+          </svg>
+        </div>
+        <svg class="card-visa-logo" viewBox="0 0 80 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M32 2L25 24H18L25 2H32Z" fill="white"/>
+          <path d="M56 2.5C54.3 1.9 51.6 1.2 48.3 1.2C41.2 1.2 36.2 4.9 36.2 10.1C36.2 14 39.8 16.2 42.5 17.5C45.3 18.8 46.2 19.7 46.2 20.9C46.2 22.7 44 23.5 42 23.5C39.2 23.5 37.7 23.1 35.3 22.1L34.3 21.7L33.3 27.7C35.2 28.5 38.8 29.2 42.6 29.2C50.2 29.2 55 25.6 55 20C55 16.9 53.1 14.5 49.1 12.5C46.6 11.3 45 10.4 45 9.1C45 7.9 46.4 6.7 49.3 6.7C51.7 6.6 53.5 7.2 54.9 7.8L55.6 8.1L56 2.5Z" fill="white"/>
+          <path d="M71 2H65.5C63.8 2 62.5 2.5 61.8 4.2L51 24H58.6L60.1 19.8H69.4L70.3 24H77L71 2ZM62.1 14.5C62.6 13.1 64.7 7.4 64.7 7.4C64.6 7.5 65.1 6.1 65.4 5.2L65.8 7.2C65.8 7.2 67 13.1 67.3 14.5H62.1Z" fill="white"/>
+          <path d="M14 2L7.5 17.1L6.8 13.5C5.6 9.7 2.1 5.6 -1.8 3.4L5 24H12.7L22.5 2H14Z" fill="white"/>
+          <path d="M4 2H-7.5L-7.6 2.5C0.4 4.5 5.9 8.7 7.9 13.5L5.8 4.2C5.4 2.5 4.3 2.1 4 2Z" fill="#f0a500"/>
+        </svg>
+      </div>
+      <div class="card-balance-row">$4,320.20</div>
+      <div class="card-bottom-row">
+        <span class="card-dots">•••• •••• •••• 4821</span>
+        <span class="card-expiry">12/27</span>
+      </div>
+    </div>
+
+    <!-- RIGHT card: dark charcoal -->
+    <div class="visa-card card-right" id="cardRight">
+      <div class="card-top-row">
+        <div class="card-chip">
+          <svg viewBox="0 0 32 24" fill="none">
+            <rect width="32" height="24" rx="4" fill="url(#chip2)"/>
+            <defs>
+              <linearGradient id="chip2" x1="0" y1="0" x2="32" y2="24" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#d0c0a0"/>
+                <stop offset="50%" stop-color="#b0a080"/>
+                <stop offset="100%" stop-color="#907860"/>
+              </linearGradient>
+            </defs>
+            <rect x="4" y="8" width="24" height="8" rx="2" fill="rgba(0,0,0,0.15)"/>
+            <line x1="16" y1="0" x2="16" y2="24" stroke="rgba(0,0,0,0.12)" stroke-width="1"/>
+            <line x1="0" y1="12" x2="32" y2="12" stroke="rgba(0,0,0,0.12)" stroke-width="1"/>
+          </svg>
+        </div>
+        <svg class="card-visa-logo" viewBox="0 0 80 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M32 2L25 24H18L25 2H32Z" fill="rgba(255,255,255,0.5)"/>
+          <path d="M56 2.5C54.3 1.9 51.6 1.2 48.3 1.2C41.2 1.2 36.2 4.9 36.2 10.1C36.2 14 39.8 16.2 42.5 17.5C45.3 18.8 46.2 19.7 46.2 20.9C46.2 22.7 44 23.5 42 23.5C39.2 23.5 37.7 23.1 35.3 22.1L34.3 21.7L33.3 27.7C35.2 28.5 38.8 29.2 42.6 29.2C50.2 29.2 55 25.6 55 20C55 16.9 53.1 14.5 49.1 12.5C46.6 11.3 45 10.4 45 9.1C45 7.9 46.4 6.7 49.3 6.7C51.7 6.6 53.5 7.2 54.9 7.8L55.6 8.1L56 2.5Z" fill="rgba(255,255,255,0.5)"/>
+          <path d="M71 2H65.5C63.8 2 62.5 2.5 61.8 4.2L51 24H58.6L60.1 19.8H69.4L70.3 24H77L71 2ZM62.1 14.5L64.7 7.4L65.8 7.2L67.3 14.5H62.1Z" fill="rgba(255,255,255,0.5)"/>
+          <path d="M14 2L7.5 17.1L6.8 13.5C5.6 9.7 2.1 5.6 -1.8 3.4L5 24H12.7L22.5 2H14Z" fill="rgba(255,255,255,0.5)"/>
+        </svg>
+      </div>
+      <div class="card-balance-row">$5,750.20</div>
+      <div class="card-bottom-row">
+        <span class="card-dots">•••• •••• •••• 3902</span>
+        <span class="card-expiry">08/28</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="cards-features">
+    <div class="cf-item">
+      <!-- money bag icon from screenshot -->
+      <div class="cf-icon-svg">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="18" fill="rgba(234,179,8,0.15)"/>
+          <path d="M15 14C15 11.8 17.2 10 20 10C22.8 10 25 11.8 25 14C27.8 14.5 30 16.8 30 19.5C30 24.2 25.5 28 20 28C14.5 28 10 24.2 10 19.5C10 16.8 12.2 14.5 15 14Z" fill="#eab308" opacity="0.9"/>
+          <path d="M17 12C17 12 18 10 20 10C22 10 23 12 23 12" stroke="#ca8a04" stroke-width="1.5" stroke-linecap="round"/>
+          <text x="20" y="22" text-anchor="middle" font-size="9" fill="white" font-weight="700">$</text>
+        </svg>
+      </div>
+      <div class="cf-label">See your real net worth</div>
+      <div class="cf-desc">Get a single, real-time view of everything you own in one place.</div>
+    </div>
+    <div class="cf-item">
+      <!-- lightning bolt from screenshot -->
+      <div class="cf-icon-svg">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="18" fill="rgba(251,146,60,0.15)"/>
+          <path d="M22 10L13 22H20L18 30L27 18H20L22 10Z" fill="#fb923c"/>
+        </svg>
+      </div>
+      <div class="cf-label">Move money when you need it</div>
+      <div class="cf-desc">Transfer funds seamlessly between assets, accounts, and spending.</div>
+    </div>
+    <div class="cf-item">
+      <!-- chart bar icon from screenshot -->
+      <div class="cf-icon-svg">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="18" fill="rgba(99,102,241,0.15)"/>
+          <rect x="11" y="22" width="4" height="8" rx="1" fill="#818cf8"/>
+          <rect x="18" y="17" width="4" height="13" rx="1" fill="#6366f1"/>
+          <rect x="25" y="13" width="4" height="17" rx="1" fill="#4f46e5"/>
+        </svg>
+      </div>
+      <div class="cf-label">Make confident decisions</div>
+      <div class="cf-desc">Understand your performance, risk, and exposure before you act.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ SOLUTIONS ═══════════════════════════ -->
+<section id="how" class="solutions-section">
+  <div class="badge-pill">
+    <svg width="10" height="10" viewBox="0 0 10 10" fill="#10b981"><circle cx="5" cy="5" r="4"/></svg>
+    The Solution
+  </div>
+  <h2 class="section-title">A New Way To<br>Experience Wealth</h2>
+  <p class="section-sub">0xwealth is designed as a wealth operating system — not just another finance app.</p>
+  <div class="solutions-grid">
+    <!-- phone icon -->
+    <div class="sol-item">
+      <div class="sol-icon-wrap">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="48" height="48" rx="12" fill="rgba(16,185,129,0.08)"/>
+          <rect x="15" y="8" width="18" height="32" rx="3" stroke="#10b981" stroke-width="1.5" fill="none"/>
+          <line x1="21" y1="13" x2="27" y2="13" stroke="#10b981" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="24" cy="35" r="1.5" fill="#10b981"/>
+        </svg>
+      </div>
+      <div class="sol-label">One app for all assets</div>
+      <div class="sol-desc">Get a single, real-time view of everything you own in one place.</div>
+    </div>
+    <!-- wifi/signal icon -->
+    <div class="sol-item">
+      <div class="sol-icon-wrap">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="48" height="48" rx="12" fill="rgba(16,185,129,0.08)"/>
+          <path d="M14 24C14 24 17 19 24 19C31 19 34 24 34 24" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+          <path d="M18 28C18 28 20 25 24 25C28 25 30 28 30 28" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+          <circle cx="24" cy="32" r="2" fill="#10b981"/>
+        </svg>
+      </div>
+      <div class="sol-label">Real-time net worth visibility</div>
+      <div class="sol-desc">See your total wealth update instantly as markets and balances change.</div>
+    </div>
+    <!-- arrows icon -->
+    <div class="sol-item">
+      <div class="sol-icon-wrap">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="48" height="48" rx="12" fill="rgba(16,185,129,0.08)"/>
+          <path d="M16 20 L24 14 L32 20" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <path d="M24 14 L24 30" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+          <path d="M16 28 L24 34 L32 28" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+      </div>
+      <div class="sol-label">Seamless movement between investing and spending</div>
+      <div class="sol-desc">Move funds instantly from investments to everyday spending without friction.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ ORBIT ═══════════════════════════ -->
+<section id="system" class="orbit-section">
+  <div class="badge-pill">
+    <svg width="10" height="10" viewBox="0 0 10 10" fill="#10b981"><circle cx="5" cy="5" r="4"/></svg>
+    How 0xwealth Works
+  </div>
+  <h2 class="section-title">Built As A Connected<br>System</h2>
+  <p class="section-sub">Built to bring every tool into a single agentic platform, automating the repetitive and amplifying the strategic.</p>
+  <div class="orbit-stage" id="orbitStage">
+    <div class="orbit-ring orbit-ring-1"></div>
+    <div class="orbit-ring orbit-ring-2"></div>
+
+    <!-- Center W logo — green circle with upward arrow/chart -->
+    <div class="orbit-center" id="orbitCenter">
+      <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="26" cy="26" r="26" fill="#10b981"/>
+        <path d="M13 34 L18 22 L22 30 L26 18 L30 30 L34 22 L39 34" stroke="black" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <path d="M26 14 L30 18" stroke="black" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <!-- Crypto node — top center -->
+    <div class="orbit-node node-top" id="nodeTop">
+      <div class="node-icon-box">
+        <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="10" cy="10" r="9" fill="#f59e0b" opacity="0.2"/>
+          <text x="10" y="14" text-anchor="middle" font-size="9" fill="#f59e0b" font-weight="800" font-family="sans-serif">₿</text>
+        </svg>
+      </div>
+      <div class="node-text">
+        <div class="node-label">Crypto</div>
+        <div class="node-desc">Manage and track digital assets</div>
+      </div>
+    </div>
+
+    <!-- Caption node — mid left -->
+    <div class="orbit-node node-left" id="nodeLeft">
+      <div class="node-icon-box">
+        <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="3" width="7" height="7" rx="1.5" fill="#a1a1aa" opacity="0.7"/>
+          <rect x="11" y="3" width="7" height="7" rx="1.5" fill="#a1a1aa" opacity="0.7"/>
+          <rect x="2" y="12" width="7" height="7" rx="1.5" fill="#a1a1aa" opacity="0.7"/>
+          <rect x="11" y="12" width="7" height="7" rx="1.5" fill="#a1a1aa" opacity="0.3"/>
+        </svg>
+      </div>
+      <div class="node-text">
+        <div class="node-label">Caption</div>
+        <div class="node-desc">One intelligent connected platform</div>
+      </div>
+    </div>
+
+    <!-- Stocks node — mid right -->
+    <div class="orbit-node node-right" id="nodeRight">
+      <div class="node-icon-box">
+        <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polyline points="2,15 6,9 10,12 14,6 18,3" stroke="#a1a1aa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <polyline points="15,3 18,3 18,6" stroke="#a1a1aa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+      </div>
+      <div class="node-text">
+        <div class="node-label">Stocks and ETFs</div>
+        <div class="node-desc">Invest in traditional markets</div>
+      </div>
+    </div>
+
+    <!-- Analytics node — bottom left -->
+    <div class="orbit-node node-bottom-left" id="nodeBottomLeft">
+      <div class="node-icon-box">
+        <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="2" width="16" height="11" rx="2" stroke="#a1a1aa" stroke-width="1.5" fill="none"/>
+          <line x1="7" y1="17" x2="13" y2="17" stroke="#a1a1aa" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="10" y1="13" x2="10" y2="17" stroke="#a1a1aa" stroke-width="1.5" stroke-linecap="round"/>
+          <polyline points="5,9 8,6 11,8 15,4" stroke="#a1a1aa" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+      </div>
+      <div class="node-text">
+        <div class="node-label">Analytics</div>
+        <div class="node-desc">See insights and performance</div>
+      </div>
+    </div>
+
+    <!-- Prediction Markets node — bottom right -->
+    <div class="orbit-node node-bottom-right" id="nodeBottomRight">
+      <div class="node-icon-box">
+        <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="10" cy="10" r="7" stroke="#a1a1aa" stroke-width="1.5" fill="none"/>
+          <path d="M10 3 L10 10 L14 14" stroke="#a1a1aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <circle cx="10" cy="10" r="1.5" fill="#a1a1aa"/>
+        </svg>
+      </div>
+      <div class="node-text">
+        <div class="node-label">Prediction Markets</div>
+        <div class="node-desc">Trade real world outcomes</div>
+      </div>
+    </div>
+
+    <!-- connector lines -->
+    <svg class="orbit-lines" viewBox="0 0 780 520" xmlns="http://www.w3.org/2000/svg">
+      <line class="o-line" x1="390" y1="260" x2="390" y2="30"/>
+      <line class="o-line" x1="390" y1="260" x2="30"  y2="218"/>
+      <line class="o-line" x1="390" y1="260" x2="720" y2="218"/>
+      <line class="o-line" x1="390" y1="260" x2="110" y2="460"/>
+      <line class="o-line" x1="390" y1="260" x2="640" y2="460"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ FEATURES ═══════════════════════════ -->
+<section id="features" class="features-section">
+  <div class="badge-pill">
+    <svg width="10" height="10" viewBox="0 0 10 10"><rect x="1" y="1" width="3" height="3" rx="0.5" fill="#10b981"/><rect x="6" y="1" width="3" height="3" rx="0.5" fill="#10b981"/><rect x="1" y="6" width="3" height="3" rx="0.5" fill="#10b981"/><rect x="6" y="6" width="3" height="3" rx="0.5" fill="#10b981"/></svg>
+    Features
+  </div>
+  <h2 class="section-title">What You Can<br>Do With 0xwealth</h2>
+  <p class="section-sub">Manage, invest, analyze, and spend your wealth in one place.</p>
+  <div class="features-grid">
+
+    <!-- 1. Crypto -->
+    <div class="feat-card">
+      <div class="feat-spotlight"></div>
+      <div class="feat-inner">
+        <div class="feat-visual feat-crypto">
+          <!-- 3D-style bitcoin coin -->
+          <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="feat-svg-main">
+            <defs>
+              <radialGradient id="coinGrad" cx="35%" cy="30%" r="65%">
+                <stop offset="0%" stop-color="#fde68a"/>
+                <stop offset="40%" stop-color="#f59e0b"/>
+                <stop offset="100%" stop-color="#92400e"/>
+              </radialGradient>
+              <filter id="coinShadow">
+                <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#f59e0b" flood-opacity="0.4"/>
+              </filter>
+            </defs>
+            <ellipse cx="60" cy="75" rx="38" ry="8" fill="#f59e0b" opacity="0.15"/>
+            <circle cx="60" cy="58" r="38" fill="url(#coinGrad)" filter="url(#coinShadow)"/>
+            <circle cx="60" cy="58" r="32" fill="none" stroke="#fde68a" stroke-width="1" opacity="0.4"/>
+            <!-- B letter -->
+            <text x="60" y="67" text-anchor="middle" font-size="32" font-weight="900" fill="#7c2d12" font-family="sans-serif" opacity="0.9">₿</text>
+            <!-- shine -->
+            <ellipse cx="48" cy="44" rx="10" ry="5" fill="white" opacity="0.18" transform="rotate(-30 48 44)"/>
+          </svg>
+        </div>
+        <div class="feat-label-row">
+          <span class="feat-num">01</span>
+          <span class="feat-title">Crypto</span>
+        </div>
+        <div class="feat-desc">Buy, sell, hold, and track digital assets with a clean, simple experience.</div>
+      </div>
+    </div>
+
+    <!-- 2. Stocks & ETFs -->
+    <div class="feat-card">
+      <div class="feat-spotlight"></div>
+      <div class="feat-inner">
+        <div class="feat-visual feat-stocks">
+          <svg viewBox="0 0 120 110" fill="none" xmlns="http://www.w3.org/2000/svg" class="feat-svg-main">
+            <defs>
+              <linearGradient id="stockFill" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#10b981" stop-opacity="0.3"/>
+                <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <text x="10" y="28" font-size="9" fill="#52525b" font-family="monospace">What You Can</text>
+            <text x="10" y="40" font-size="9" fill="#52525b" font-family="monospace">Do with 0xwealth</text>
+            <path d="M10,85 C20,80 30,70 45,62 C60,54 65,65 80,52 C90,43 100,46 110,35" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round"/>
+            <path d="M10,85 C20,80 30,70 45,62 C60,54 65,65 80,52 C90,43 100,46 110,35 L110,95 L10,95Z" fill="url(#stockFill)"/>
+            <!-- grid lines -->
+            <line x1="10" y1="95" x2="110" y2="95" stroke="#27272a" stroke-width="0.5"/>
+            <line x1="10" y1="75" x2="110" y2="75" stroke="#27272a" stroke-width="0.5" stroke-dasharray="3 3"/>
+            <line x1="10" y1="55" x2="110" y2="55" stroke="#27272a" stroke-width="0.5" stroke-dasharray="3 3"/>
+          </svg>
+        </div>
+        <div class="feat-label-row">
+          <span class="feat-num">02</span>
+          <span class="feat-title">Stocks &amp; ETFs</span>
+        </div>
+        <div class="feat-desc">Access traditional markets without switching platforms.</div>
+      </div>
+    </div>
+
+    <!-- 3. Prediction Markets -->
+    <div class="feat-card">
+      <div class="feat-spotlight"></div>
+      <div class="feat-inner">
+        <div class="feat-visual feat-predict">
+          <!-- Plus/cross 3D icon like screenshot -->
+          <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="feat-svg-main">
+            <defs>
+              <radialGradient id="crossGrad" cx="35%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#64748b"/>
+                <stop offset="100%" stop-color="#1e293b"/>
+              </radialGradient>
+              <filter id="crossShadow">
+                <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity="0.5"/>
+              </filter>
+            </defs>
+            <g filter="url(#crossShadow)" transform="rotate(-15 60 60)">
+              <!-- vertical bar -->
+              <rect x="48" y="22" width="24" height="76" rx="12" fill="url(#crossGrad)"/>
+              <!-- horizontal bar -->
+              <rect x="22" y="48" width="76" height="24" rx="12" fill="url(#crossGrad)"/>
+              <!-- inner highlight -->
+              <rect x="50" y="24" width="8" height="30" rx="4" fill="white" opacity="0.12"/>
+              <rect x="24" y="50" width="30" height="8" rx="4" fill="white" opacity="0.12"/>
+            </g>
+          </svg>
+        </div>
+        <div class="feat-label-row">
+          <span class="feat-num">03</span>
+          <span class="feat-title">Prediction Markets</span>
+        </div>
+        <div class="feat-desc">Participate in real-world outcome markets — directly from the same app.</div>
+      </div>
+    </div>
+
+    <!-- 4. Unified Analytics -->
+    <div class="feat-card">
+      <div class="feat-spotlight"></div>
+      <div class="feat-inner">
+        <div class="feat-visual feat-analytics">
+          <!-- Portfolio list like screenshot -->
+          <div class="feat-analytics-ui">
+            <div class="fau-title">Portfolio Overview</div>
+            <div class="fau-row"><span class="fau-name">Bitcoin</span><span class="fau-val green">+$840.20</span></div>
+            <div class="fau-row"><span class="fau-name">Ethereum</span><span class="fau-val green">+$320.10</span></div>
+            <div class="fau-row"><span class="fau-name">S&amp;P 500</span><span class="fau-val red">−$48.00</span></div>
+            <div class="fau-row"><span class="fau-name">Prediction</span><span class="fau-val green">+$120.00</span></div>
+          </div>
+        </div>
+        <div class="feat-label-row">
+          <span class="feat-num">04</span>
+          <span class="feat-title">Unified Analytics</span>
+        </div>
+        <div class="feat-desc">See your total wealth, performance, and risk at a glance.</div>
+      </div>
+    </div>
+
+    <!-- 5. Instant Liquidity -->
+    <div class="feat-card">
+      <div class="feat-spotlight"></div>
+      <div class="feat-inner">
+        <div class="feat-visual feat-liquidity">
+          <!-- Transfer UI like screenshot -->
+          <div class="feat-transfer-ui">
+            <div class="ftu-label">Instant Transfer</div>
+            <div class="ftu-row">
+              <div class="ftu-box">
+                <div class="ftu-icon">📈</div>
+                <div class="ftu-name">Invest</div>
+              </div>
+              <svg width="32" height="16" viewBox="0 0 32 16" fill="none">
+                <path d="M2 8 H28 M22 3 L28 8 L22 13" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <div class="ftu-box">
+                <div class="ftu-icon">💳</div>
+                <div class="ftu-name">Spend</div>
+              </div>
+            </div>
+            <div class="ftu-amount">$1,200.00</div>
+          </div>
+        </div>
+        <div class="feat-label-row">
+          <span class="feat-num">05</span>
+          <span class="feat-title">Instant Liquidity</span>
+        </div>
+        <div class="feat-desc">Move money easily between investments and visible cash.</div>
+      </div>
+    </div>
+
+    <!-- 6. Spending -->
+    <div class="feat-card">
+      <div class="feat-spotlight"></div>
+      <div class="feat-inner">
+        <div class="feat-visual feat-spending">
+          <!-- Mini phone with W logo like screenshot -->
+          <div class="feat-spending-wrap">
+            <div class="fsw-phone">
+              <div class="fsw-screen">
+                <div class="fsw-logo-wrap">
+                  <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" width="22" height="22">
+                    <circle cx="14" cy="14" r="14" fill="#10b981"/>
+                    <path d="M7 19 L10 11 L13 17 L14 13 L17 17 L20 11 L23 19" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                  </svg>
+                </div>
+                <div class="fsw-balance">$3,240.50</div>
+                <div class="fsw-card-mini">
+                  <div class="fsw-chip"></div>
+                  <div class="fsw-visa-text">VISA</div>
+                </div>
+              </div>
+            </div>
+            <!-- floating G pay / tap icon -->
+            <div class="fsw-badge">
+              <svg viewBox="0 0 16 16" fill="none" width="12" height="12"><circle cx="8" cy="8" r="7" fill="#10b981" opacity="0.3"/><circle cx="8" cy="8" r="4" fill="#10b981"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="feat-label-row">
+          <span class="feat-num">06</span>
+          <span class="feat-title">Spending</span>
+        </div>
+        <div class="feat-desc">Use your wealth in the real world with the 0xwealth card.</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════ INTELLIGENCE ═══════════════════════════ -->
+<section id="intelligence" class="intelligence-section">
+  <div class="badge-pill">
+    <svg viewBox="0 0 10 10" width="10" height="10" fill="none"><path d="M5 1 L6.5 4 L10 4.5 L7.5 7 L8 10 L5 8.5 L2 10 L2.5 7 L0 4.5 L3.5 4Z" fill="#10b981"/></svg>
+    Intelligence Built In
+  </div>
+  <h2 class="section-title">Smart, Not Complicated</h2>
+  <p class="section-sub">0xwealth uses intelligent systems to help you understand your money better — without taking control away from you.</p>
+  <div class="intel-grid">
+
+    <!-- Portfolio Insights — pie/chart icon -->
+    <div class="intel-item">
+      <div class="intel-icon-wrap">
+        <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="44" height="44" rx="10" fill="rgba(16,185,129,0.08)"/>
+          <circle cx="22" cy="22" r="12" stroke="#a1a1aa" stroke-width="1.5" fill="none"/>
+          <path d="M22 10 A12 12 0 0 1 34 22" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+          <circle cx="22" cy="22" r="3" fill="#10b981"/>
+          <line x1="22" y1="22" x2="22" y2="12" stroke="#a1a1aa" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="22" y1="22" x2="29" y2="26" stroke="#a1a1aa" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="intel-label">Portfolio Insights</div>
+      <div class="intel-desc">Clear visibility into portfolio performance.</div>
+    </div>
+
+    <!-- Risk Awareness — shield icon -->
+    <div class="intel-item">
+      <div class="intel-icon-wrap">
+        <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="44" height="44" rx="10" fill="rgba(16,185,129,0.08)"/>
+          <path d="M22 10 L32 14 L32 22 C32 27 27.5 31.5 22 34 C16.5 31.5 12 27 12 22 L12 14 Z" stroke="#a1a1aa" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+          <line x1="22" y1="18" x2="22" y2="24" stroke="#10b981" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="22" cy="27" r="1.2" fill="#10b981"/>
+        </svg>
+      </div>
+      <div class="intel-label">Risk Awareness</div>
+      <div class="intel-desc">Understand exposure and potential downside.</div>
+    </div>
+
+    <!-- Smart Alerts — bell icon -->
+    <div class="intel-item">
+      <div class="intel-icon-wrap">
+        <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="44" height="44" rx="10" fill="rgba(16,185,129,0.08)"/>
+          <path d="M22 12 C18 12 15 15 15 19 L15 25 L12 28 L32 28 L29 25 L29 19 C29 15 26 12 22 12Z" stroke="#a1a1aa" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+          <path d="M19 28 C19 29.7 20.3 31 22 31 C23.7 31 25 29.7 25 28" stroke="#a1a1aa" stroke-width="1.5" fill="none"/>
+          <circle cx="28" cy="16" r="4" fill="#10b981"/>
+          <path d="M27 16 L28 17 L30 15" stroke="black" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+      </div>
+      <div class="intel-label">Smart Alerts</div>
+      <div class="intel-desc">Get notified when it matters.</div>
+    </div>
+
+    <!-- Future Automation — sparkle/wand icon -->
+    <div class="intel-item">
+      <div class="intel-icon-wrap">
+        <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="44" height="44" rx="10" fill="rgba(16,185,129,0.08)"/>
+          <line x1="14" y1="30" x2="26" y2="18" stroke="#a1a1aa" stroke-width="2" stroke-linecap="round"/>
+          <rect x="24" y="10" width="10" height="10" rx="2" stroke="#a1a1aa" stroke-width="1.5" fill="none" transform="rotate(45 29 15)"/>
+          <circle cx="14" cy="30" r="2" fill="#10b981"/>
+          <!-- sparkle dots -->
+          <circle cx="32" cy="30" r="1.2" fill="#10b981" opacity="0.7"/>
+          <circle cx="28" cy="34" r="0.8" fill="#10b981" opacity="0.5"/>
+          <circle cx="35" cy="26" r="0.8" fill="#10b981" opacity="0.5"/>
+        </svg>
+      </div>
+      <div class="intel-label">Future Automation Features</div>
+      <div class="intel-desc">Tools that help you act better.</div>
+    </div>
+  </div>
+  <div class="intel-progress-bar"><div class="intel-progress-fill"></div></div>
+</section>
+
+<!-- ═══════════════════════════ BUILT FOR ═══════════════════════════ -->
+<section id="builtfor" class="builtfor-section">
+  <div class="badge-pill">
+    <svg viewBox="0 0 10 10" width="10" height="10" fill="none"><circle cx="5" cy="5" r="4" stroke="#10b981" stroke-width="1.5"/><path d="M3 5 L4.5 6.5 L7 3.5" stroke="#10b981" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    Who it's For
+  </div>
+  <h2 class="section-title">Built For Modern Investors</h2>
+  <p class="section-sub">For those who want a clearer and more confident way to manage wealth.</p>
+  <div class="builtfor-grid">
+
+    <div class="bf-item">
+      <div class="bf-icon-wrap">
+        <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="44" height="44" rx="22" fill="rgba(245,158,11,0.12)"/>
+          <circle cx="22" cy="22" r="10" fill="#f59e0b" opacity="0.2"/>
+          <text x="22" y="27" text-anchor="middle" font-size="14" fill="#f59e0b" font-weight="800" font-family="sans-serif">₿</text>
+        </svg>
+      </div>
+      <div class="bf-title">Crypto-native users</div>
+      <div class="bf-desc">People who actively use and manage digital assets.</div>
+    </div>
+
+    <div class="bf-item">
+      <div class="bf-icon-wrap">
+        <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="44" height="44" rx="22" fill="rgba(99,102,241,0.12)"/>
+          <rect x="14" y="16" width="16" height="12" rx="2" stroke="#818cf8" stroke-width="1.5" fill="none"/>
+          <line x1="18" y1="16" x2="18" y2="12" stroke="#818cf8" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="26" y1="16" x2="26" y2="12" stroke="#818cf8" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="17" y1="21" x2="27" y2="21" stroke="#818cf8" stroke-width="1" stroke-linecap="round" opacity="0.5"/>
+        </svg>
+      </div>
+      <div class="bf-title">Builders and founders</div>
+      <div class="bf-desc">Entrepreneurs managing personal and business capital.</div>
+    </div>
+
+    <div class="bf-item">
+      <div class="bf-icon-wrap">
+        <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="44" height="44" rx="22" fill="rgba(16,185,129,0.12)"/>
+          <rect x="12" y="18" width="20" height="13" rx="3" stroke="#10b981" stroke-width="1.5" fill="none"/>
+          <path d="M17 18 L17 15 C17 13.3 18.3 12 20 12 L24 12 C25.7 12 27 13.3 27 15 L27 18" stroke="#10b981" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <circle cx="22" cy="25" r="2" fill="#10b981" opacity="0.6"/>
+        </svg>
+      </div>
+      <div class="bf-title">Digital professionals</div>
+      <div class="bf-desc">Remote workers and tech-savvy earners with diverse income streams.</div>
+    </div>
+
+    <div class="bf-item">
+      <div class="bf-icon-wrap">
+        <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="44" height="44" rx="22" fill="rgba(251,146,60,0.12)"/>
+          <circle cx="22" cy="18" r="5" stroke="#fb923c" stroke-width="1.5" fill="none"/>
+          <path d="M13 32 C13 28 17 26 22 26 C27 26 31 28 31 32" stroke="#fb923c" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+        </svg>
+      </div>
+      <div class="bf-title">Anyone who wants clarity</div>
+      <div class="bf-desc">Those who prefer simplicity over financial complexity.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ SECURITY ═══════════════════════════ -->
+<section id="security" class="security-section">
+  <div class="security-inner">
+    <div class="sec-left">
+      <div class="badge-pill">
+        <svg viewBox="0 0 12 14" width="10" height="12" fill="none"><path d="M6 1 L11 3.5 L11 7.5 C11 10.5 8.8 13 6 14 C3.2 13 1 10.5 1 7.5 L1 3.5 Z" stroke="#10b981" stroke-width="1.3" fill="none" stroke-linejoin="round"/></svg>
+        Security &amp; Trust
+      </div>
+      <h2 class="section-title" style="text-align:left">Designed With<br>Trust At The Core</h2>
+      <p class="section-sub" style="text-align:left;margin-left:0">Your trust means more than features. That's why 0xwealth is built with a compliance-first, partner-based architecture.</p>
+      <ul class="sec-list">
+        <li>
+          <span class="sec-check-icon">
+            <svg viewBox="0 0 16 16" fill="none" width="16" height="16"><circle cx="8" cy="8" r="7" fill="rgba(16,185,129,0.15)"/><path d="M5 8 L7 10 L11 6" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          Licensed partners
+        </li>
+        <li>
+          <span class="sec-check-icon">
+            <svg viewBox="0 0 16 16" fill="none" width="16" height="16"><circle cx="8" cy="8" r="7" fill="rgba(16,185,129,0.15)"/><path d="M5 8 L7 10 L11 6" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          Secure payment rails
+        </li>
+        <li>
+          <span class="sec-check-icon">
+            <svg viewBox="0 0 16 16" fill="none" width="16" height="16"><circle cx="8" cy="8" r="7" fill="rgba(16,185,129,0.15)"/><path d="M5 8 L7 10 L11 6" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          Regulated on-ramps and off-ramps
+        </li>
+        <li>
+          <span class="sec-check-icon">
+            <svg viewBox="0 0 16 16" fill="none" width="16" height="16"><circle cx="8" cy="8" r="7" fill="rgba(16,185,129,0.15)"/><path d="M5 8 L7 10 L11 6" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          No unnecessary exposure
+        </li>
+      </ul>
+    </div>
+
+    <div class="sec-right">
+      <!-- Phone UI matching screenshot exactly -->
+      <div class="sec-phone-wrap">
+        <div class="sec-phone">
+          <div class="sec-ph-screen">
+            <!-- status bar -->
+            <div class="sph-statusbar">
+              <span>13:13</span>
+              <div class="sph-status-icons">
+                <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><rect x="0" y="2" width="2" height="6" rx="1" fill="white" opacity=".4"/><rect x="3" y="1" width="2" height="7" rx="1" fill="white" opacity=".6"/><rect x="6" y="0" width="2" height="8" rx="1" fill="white"/><rect x="10" y="1" width="2" height="7" rx="1" fill="white"/></svg>
+                <svg width="10" height="8" viewBox="0 0 14 10" fill="none"><path d="M7 2C9.8 2 11.5 3.5 11.5 3.5L10 5C10 5 9 4 7 4C5 4 4 5 4 5L2.5 3.5C2.5 3.5 4.2 2 7 2Z" fill="white"/><circle cx="7" cy="8" r="1.2" fill="white"/></svg>
+              </div>
+            </div>
+            <!-- card header -->
+            <div class="sph-header">
+              <span class="sph-title">Card</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#52525b" stroke-width="2"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+            </div>
+            <!-- card visual -->
+            <div class="sph-card-visual">
+              <div class="sph-card-number">•••• •••• •••• 4821</div>
+              <div class="sph-card-name">ALIM KH.</div>
+              <div class="sph-card-exp">12/27</div>
+              <div class="sph-card-visa">VISA</div>
+            </div>
+            <!-- balance -->
+            <div class="sph-balance-label">Card balance</div>
+            <div class="sph-balance">$3,240.50</div>
+            <div class="sph-avail">Available on your virtual card</div>
+            <!-- actions -->
+            <div class="sph-actions">
+              <button class="sph-btn">Add money</button>
+              <button class="sph-btn">Transfer to card</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ CTA ═══════════════════════════ -->
+<section id="cta" class="cta-section">
+  <div class="cta-glow"></div>
+  <div class="cta-box">
+    <div class="cta-logo-wrap">
+      <!-- W icon matching nav logo style -->
+      <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg" width="52" height="52">
+        <rect width="52" height="52" rx="14" fill="linear-gradient(135deg,#10b981,#065f46)"/>
+        <rect width="52" height="52" rx="14" fill="url(#ctaLogoBg)"/>
+        <defs>
+          <linearGradient id="ctaLogoBg" x1="0" y1="0" x2="52" y2="52">
+            <stop offset="0%" stop-color="#10b981"/>
+            <stop offset="100%" stop-color="#065f46"/>
+          </linearGradient>
+        </defs>
+        <path d="M11 34 L17 18 L22 28 L26 16 L30 28 L35 18 L41 34" stroke="black" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <path d="M26 12 L31 17" stroke="black" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <h2 class="cta-title">Start Building Wealth<br>With Clarity</h2>
+    <p class="cta-sub">Join the early access list and be among the first to experience 0xwealth.</p>
+    <form class="cta-form" onsubmit="return false;">
+      <input type="email" class="cta-input" placeholder="Email address" />
+      <button type="submit" class="cta-submit">Request Early Access →</button>
+    </form>
+    <p class="cta-fine">No spam. No hype. Just meaningful updates.</p>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="#" class="nav-logo" style="text-decoration:none">
+        <div class="logo-icon">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="14" cy="14" r="14" fill="#10b981"/>
+            <path d="M7 19 L10 11 L13 17 L14 13 L17 17 L20 11 L23 19" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
+        </div>
+        <span class="logo-text">0xwealth</span>
+      </a>
+      <p>A modern wealth platform for managing crypto, stocks, predictions, analytics, and everyday spending in one intelligent place.</p>
+      <p class="footer-copy">© 2026 0xwealth</p>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Product</div>
+      <ul>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#intelligence">Intelligence</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#cta">Early Access</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Information</div>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Support</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
